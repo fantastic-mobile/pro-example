@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-mobile 提供技术支持
+ * Powered by Fantastic-mobile
+ * https://fantastic-mobile.hurui.me
+ */
+  
+import{t as e}from"./AppPageLayout-Dk3Kb_iP.js";import{M as t,S as n}from"./src-BhpFEWYq.js";import{Et as r,R as i,V as a,_ as o,_t as s,dt as c,et as l,f as u,h as d,i as f,p,qt as m,rt as h,v as g,y as _}from"./runtime-core.esm-bundler-DBOCWPoU.js";import{_ as v}from"./useApi-SF8tY_yo-BDdhiIN2.js";var y={class:`p-4 flex flex-col gap-4`},b={class:`flex gap-2`},x={class:`flex gap-2`},S={class:`flex gap-2`},C=_({__name:`style`,setup(_){let C=v(),w=s(!1),T=s(!1),E=s(!1);return l(T,e=>{e&&(E.value=!1)}),l(E,e=>{e&&(T.value=!1)}),(s,l)=>{let _=n,v=t,D=e;return i(),p(D,{navbar:``,"navbar-border":r(w),"navbar-radius":r(T),"navbar-mask":r(E)},{default:h(()=>[u(`div`,y,[u(`div`,b,[l[4]||(l[4]=u(`p`,null,`边框`,-1)),g(_,{modelValue:r(w),"onUpdate:modelValue":l[0]||(l[0]=e=>c(w)?w.value=e:null)},null,8,[`modelValue`])]),u(`div`,x,[l[5]||(l[5]=u(`p`,null,`圆角`,-1)),g(_,{modelValue:r(T),"onUpdate:modelValue":l[1]||(l[1]=e=>c(T)?T.value=e:null)},null,8,[`modelValue`])]),u(`div`,S,[l[6]||(l[6]=u(`p`,null,`渐变遮罩`,-1)),g(_,{modelValue:r(E),"onUpdate:modelValue":l[2]||(l[2]=e=>c(E)?E.value=e:null)},null,8,[`modelValue`])]),l[8]||(l[8]=u(`p`,null,[o(`由于圆角使用了 `),u(`code`,null,`overflow-hidden`),o(` 属性，会影响渐变遮罩效果，故两者不建议同时使用。`)],-1)),g(v,{onClick:l[3]||(l[3]=e=>r(C).back())},{default:h(()=>[...l[7]||(l[7]=[o(` 返回 `,-1)])]),_:1}),(i(),d(f,null,a(50,e=>u(`div`,{key:e,class:`text-center`},m(e),1)),64))])]),_:1},8,[`navbar-border`,`navbar-radius`,`navbar-mask`])}}});export{C as default};

@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-mobile 提供技术支持
+ * Powered by Fantastic-mobile
+ * https://fantastic-mobile.hurui.me
+ */
+  
+import{Et as e,O as t,R as n,U as r,X as i,_t as a,d as o,dt as s,h as c,i as l,k as u,rt as d,v as f,y as p}from"./runtime-core.esm-bundler-DBOCWPoU.js";function m(e,t){let n={};for(let r=0;r<t.length;r++){let i=t[r];Object.hasOwn(e,i)&&(n[i]=e[i])}return n}var h=p({name:`VanFieldPicker`,__name:`index`,props:t({label:{},name:{},id:{},type:{},size:{},placeholder:{},border:{},colon:{},required:{},center:{},arrowDirection:{},labelClass:{},labelWidth:{},labelAlign:{},autosize:{},leftIcon:{},rightIcon:{},rules:{},round:{type:Boolean},columns:{}},{modelValue:{},modelModifiers:{}}),emits:[`update:modelValue`],setup(t){let p=t,h=o(()=>m(p,[`label`,`name`,`id`,`type`,`size`,`placeholder`,`border`,`colon`,`required`,`center`,`arrowDirection`,`labelClass`,`labelWidth`,`labelAlign`,`autosize`,`leftIcon`,`rightIcon`,`rules`])),g=o(()=>m(p,[`round`])),_=o(()=>m(p,[`columns`])),v=i(t,`modelValue`),y=a([v.value]),b=o(()=>p.columns?.find(e=>e.value===v.value)?.text),x=a(!1);return(t,i)=>{let a=r(`van-field`),o=r(`van-picker`),p=r(`van-popup`);return n(),c(l,null,[f(a,u({"model-value":e(b)},e(h),{"is-link":``,readonly:``,onClick:i[0]||(i[0]=e=>x.value=!0)}),null,16,[`model-value`]),f(p,u({show:e(x),"onUpdate:show":i[3]||(i[3]=e=>s(x)?x.value=e:null)},e(g),{position:`bottom`,teleport:`body`}),{default:d(()=>[f(o,u({"model-value":e(y)},e(_),{onConfirm:i[1]||(i[1]=({selectedOptions:e})=>{v.value=e[0]?.value,x.value=!1}),onCancel:i[2]||(i[2]=e=>x.value=!1)}),null,16,[`model-value`])]),_:1},16,[`show`])],64)}}});export{m as n,h as t};

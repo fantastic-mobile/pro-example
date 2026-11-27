@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-mobile 提供技术支持
+ * Powered by Fantastic-mobile
+ * https://fantastic-mobile.hurui.me
+ */
+  
+import{t as e}from"./AppPageLayout-Dk3Kb_iP.js";import{M as t,Rt as n,S as r,gt as i}from"./src-BhpFEWYq.js";import{Et as a,R as o,_ as s,_t as c,dt as l,f as u,it as d,p as f,rt as p,v as m,y as h}from"./runtime-core.esm-bundler-DBOCWPoU.js";import"./devtools-RytpElE1-EBJ-oAWQ.js";import{_ as g}from"./useApi-SF8tY_yo-BDdhiIN2.js";var _={class:`flex-center flex-1`},v={class:`flex-center flex-1`},y={class:`flex-center flex-1`},b={class:`p-4 flex flex-col gap-4`},x=h({__name:`custom-area`,setup(h){let x=g(),S=c(!1);return(c,h)=>{let g=i,C=r,w=t,T=e;return o(),f(T,{navbar:!1,tabbar:``,"tabbar-border":!1,"tabbar-class":`bg-[oklch(var(--background))]/80 backdrop-blur-sm`},{tabbar:p(()=>[u(`div`,_,[m(g,{name:`https://fantastic-admin.hurui.me/logo.svg`,class:`text-8`})]),d(u(`div`,v,[m(g,{name:`https://fantastic-mobile.hurui.me/logo.png`,class:`text-8`})],512),[[n,a(S)]]),u(`div`,y,[m(g,{name:`https://one-step-console.hurui.me/logo.png`,class:`text-8`})])]),default:p(()=>[u(`div`,b,[h[3]||(h[3]=u(`div`,null,`可以根据业务逻辑做更精细化的处理，比如动态切换显示内容。`,-1)),u(`div`,null,[m(C,{modelValue:a(S),"onUpdate:modelValue":h[0]||(h[0]=e=>l(S)?S.value=e:null)},null,8,[`modelValue`])]),m(w,{onClick:h[1]||(h[1]=e=>a(x).back())},{default:p(()=>[...h[2]||(h[2]=[s(` 返回 `,-1)])]),_:1}),h[4]||(h[4]=u(`img`,{src:`https://picsum.photos/200/300`},null,-1))])]),_:1})}}});export{x as default};

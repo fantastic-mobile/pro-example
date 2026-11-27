@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-mobile 提供技术支持
+ * Powered by Fantastic-mobile
+ * https://fantastic-mobile.hurui.me
+ */
+  
+import{t as e}from"./AppPageLayout-Dk3Kb_iP.js";import{A as t,Et as n,F as r,Q as i,R as a,V as o,_t as s,f as c,h as l,i as u,p as d,qt as f,rt as p,y as m}from"./runtime-core.esm-bundler-DBOCWPoU.js";import{i as h}from"./auth-DitvFDK-.js";var g={class:`m-4 flex flex-col gap-4`},_={class:`text-stone-4 after:bg-stone-2 before:bg-stone-2 dark-text-stone-6 after:dark-bg-stone-6 before:dark-bg-stone-6 text-sm font-500 flex gap-4 whitespace-nowrap items-center justify-between after:h-[1px] after:w-full before:h-[1px] before:w-full after:content-empty before:content-empty`},v=m({__name:`loadmore`,setup(m){let v=i(`layoutRef`),y=s(0),b=s(10),x=s(0),S=s([]);function C(){h.get(`page/loadmore`,{fake:!0,params:{from:y.value*b.value,limit:b.value}}).then(e=>{S.value.push(...e.data.list),y.value+=1,x.value=e.data.total,t(()=>{(v.value?.ref?.clientHeight??0)===(v.value?.ref?.scrollHeight??0)&&S.value.length<x.value&&C()})})}function w(){S.value.length<x.value&&C()}return r(()=>{C()}),(t,r)=>{let i=e;return a(),d(i,{ref_key:`layoutRef`,ref:v,navbar:``,"navbar-start-side":`back`,onReachBottom:w},{default:p(()=>[c(`div`,g,[(a(!0),l(u,null,o(n(S),(e,t)=>(a(),l(`div`,{key:t,class:`p-4 bg-[var(--g-container-bg)]`},f(e),1))),128)),c(`div`,_,f(n(S).length<n(x)?`加载更多`:`已经到底啦`),1)])]),_:1},512)}}});export{v as default};

@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-mobile 提供技术支持
+ * Powered by Fantastic-mobile
+ * https://fantastic-mobile.hurui.me
+ */
+  
+import{t as e}from"./AppPageLayout-Dk3Kb_iP.js";import{M as t,w as n}from"./src-BhpFEWYq.js";import{Et as r,R as i,U as a,_ as o,_t as s,et as c,f as l,p as u,qt as d,rt as f,v as p,y as m}from"./runtime-core.esm-bundler-DBOCWPoU.js";import{F as h,O as g,P as _}from"./devtools-RytpElE1-EBJ-oAWQ.js";import{i as v}from"./index-Bg4HVQjX.js";import{n as y}from"./vue-i18n.runtime-Dlww8Wpa.js";var b={class:`flex gap-4 justify-center`},x={class:`mt-4 text-center`},S=m({__name:`i18n`,setup(m){let{t:S}=y(),C=g(),w=s(``);c(()=>C.lang,()=>{w.value=v().format(`MMMM-dddd`)},{immediate:!0});function T(e){let t=_();t&&(e===`zh-cn`?(Object.assign(t[`zh-cn`],{hello:{world:`你好，世界！`}}),h.global.setLocaleMessage(e,t[`zh-cn`])):(Object.assign(t[`en-us`],{hello:{world:`Hello World !`}}),h.global.setLocaleMessage(e,t[`en-us`])))}return(s,c)=>{let m=a(`van-calendar`),h=n,g=t,_=e;return i(),u(_,{navbar:``,"navbar-start-side":`back`,"navbar-end-side":`i18n`},{default:f(()=>[c[4]||(c[4]=l(`div`,{class:`c-gray m-4`},` Vant 组件国际化 `,-1)),p(h,{class:`my-0`},{default:f(()=>[p(m,{poppable:!1,"show-confirm":!1,style:{height:`500px`}})]),_:1}),c[5]||(c[5]=l(`div`,{class:`c-gray m-4`},` Dayjs `,-1)),p(h,{class:`my-0`},{default:f(()=>[o(d(r(w)),1)]),_:1}),c[6]||(c[6]=l(`div`,{class:`c-gray m-4`},` 延迟加载 `,-1)),p(h,{class:`my-0`},{default:f(()=>[l(`div`,b,[p(g,{onClick:c[0]||(c[0]=e=>T(`zh-cn`))},{default:f(()=>[...c[2]||(c[2]=[o(` 载入中文 `,-1)])]),_:1}),p(g,{onClick:c[1]||(c[1]=e=>T(`en-us`))},{default:f(()=>[...c[3]||(c[3]=[o(` 载入英文 `,-1)])]),_:1})]),l(`div`,x,d(r(S)(`hello.world`)),1)]),_:1})]),_:1})}}});export{S as default};

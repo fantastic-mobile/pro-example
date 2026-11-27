@@ -1,0 +1,17 @@
+
+/**
+ * 由 Fantastic-mobile 提供技术支持
+ * Powered by Fantastic-mobile
+ * https://fantastic-mobile.hurui.me
+ */
+  
+import{t as e}from"./AppPageLayout-Dk3Kb_iP.js";import{_t as t,m as n,vt as r}from"./src-BhpFEWYq.js";import{Et as i,F as a,I as o,Kt as s,R as c,Ut as l,V as u,_ as d,_t as f,f as p,h as m,i as h,p as g,qt as _,rt as v,v as y,y as b}from"./runtime-core.esm-bundler-DBOCWPoU.js";import{t as x}from"./motion-TUxcjj8G.js";var S={class:`inline-block relative`},C=[`fill`],w=b({name:`BuiltInSparklesText`,__name:`index`,props:{text:{},sparklesCount:{default:10},colors:{default:()=>({first:`#9E7AFF`,second:`#FE8BBB`})},class:{type:[Boolean,null,String,Object,Array]}},setup(e){let t=e,n=f([]);function y(){let e=`${Math.random()*100}%`,n=`${Math.random()*100}%`,r=Math.random()>.5?t.colors.first:t.colors.second,i=Math.random()*2,a=Math.random()*1+.3,o=Math.random()*10+5;return{id:`${e}-${n}-${Date.now()}`,x:e,y:n,color:r,delay:i,scale:a,lifespan:o}}function b(){n.value=Array.from({length:t.sparklesCount},y)}function w(){n.value=n.value.map(e=>e.lifespan<=0?y():{...e,lifespan:e.lifespan-.1})}let T;return a(()=>{b(),T=window.setInterval(w,100)}),o(()=>{T&&clearInterval(T)}),(a,o)=>(c(),m(`div`,{class:l(i(r)(`text-6xl font-bold`,t.class))},[p(`span`,S,[(c(!0),m(h,null,u(n.value,e=>(c(),g(i(x),{key:e.id,initial:{opacity:0,scale:0,rotate:75},animate:{opacity:[0,1,0],scale:[0,e.scale,0],rotate:[75,120,150]},transition:{duration:.8,repeat:1/0,delay:e.delay},as:`svg`,class:`pointer-events-none absolute z-20`,style:s({left:e.x,top:e.y,opacity:0}),width:`21`,height:`21`,viewBox:`0 0 21 21`},{default:v(()=>[p(`path`,{d:`M9.82531 0.843845C10.0553 0.215178 10.9446 0.215178 11.1746 0.843845L11.8618 2.72026C12.4006 4.19229 12.3916 6.39157 13.5 7.5C14.6084 8.60843 16.8077 8.59935 18.2797 9.13822L20.1561 9.82534C20.7858 10.0553 20.7858 10.9447 20.1561 11.1747L18.2797 11.8618C16.8077 12.4007 14.6084 12.3916 13.5 13.5C12.3916 14.6084 12.4006 16.8077 11.8618 18.2798L11.1746 20.1562C10.9446 20.7858 10.0553 20.7858 9.82531 20.1562L9.13819 18.2798C8.59932 16.8077 8.60843 14.6084 7.5 13.5C6.39157 12.3916 4.19225 12.4007 2.72023 11.8618L0.843814 11.1747C0.215148 10.9447 0.215148 10.0553 0.843814 9.82534L2.72023 9.13822C4.19225 8.59935 6.39157 8.60843 7.5 7.5C8.60843 6.39157 8.59932 4.19229 9.13819 2.72026L9.82531 0.843845Z`,fill:e.color},null,8,C)]),_:2},1032,[`animate`,`transition`,`style`]))),128)),d(` `+_(e.text),1)])],2))}}),T={};function E(e,t){let n=w;return c(),g(n,{text:`Fantastic-mobile`,class:`text-2xl`})}var D=t(T,[[`render`,E]]),O=`<template>
+  <FmSparklesText text="Fantastic-mobile" class="text-2xl" />
+</template>
+`,k={};function A(e,t){let n=w;return c(),g(n,{text:`Fantastic-mobile`,"sparkles-count":50,class:`text-2xl`})}var j=t(k,[[`render`,A]]),M=`<template>
+  <FmSparklesText text="Fantastic-mobile" :sparkles-count="50" class="text-2xl" />
+</template>
+`,N={};function P(e,t){let n=w;return c(),g(n,{text:`Fantastic-mobile`,colors:{first:`#FF6B6B`,second:`#4ECDC4`},class:`text-2xl`})}var F=t(N,[[`render`,P]]),I=`<template>
+  <FmSparklesText text="Fantastic-mobile" :colors="{ first: '#FF6B6B', second: '#4ECDC4' }" class="text-2xl" />
+</template>
+`,L=b({__name:`index`,setup(t){return(t,r)=>{let a=n,o=e;return c(),g(o,{navbar:``,"navbar-start-side":`back`},{default:v(()=>[p(`div`,null,[y(a,{code:i(O)},{default:v(()=>[y(D)]),_:1},8,[`code`]),y(a,{title:`数量`,code:i(M)},{default:v(()=>[y(j)]),_:1},8,[`code`]),y(a,{title:`颜色`,code:i(I)},{default:v(()=>[y(F)]),_:1},8,[`code`])])]),_:1})}}});export{L as default};
